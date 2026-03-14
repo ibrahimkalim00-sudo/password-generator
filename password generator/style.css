@@ -1,0 +1,67 @@
+body{
+   font-family: Helvetica, sans-serif;
+}
+.container{
+    background: linear-gradient(rgba(0, 0, 0, 0.966), rgb(22, 22, 77));
+    height: 500px;
+    border: 1px solid  rgb(22, 22, 77);
+    border-radius: 15px;
+    padding-bottom: 40px;
+    width: 550px;
+}
+.g{
+    font-size: 38px;
+    color: whitesmoke;
+    margin-top: 93px;
+}
+.r{
+    font-size: 38px;
+    color: #0ae963;
+    margin-top: 40px;
+    margin-top: -25px;
+}
+h1{
+   margin-left: 50px;
+}
+h3{
+    margin-left: 50px;
+    font-size: 20px;
+    margin-top: -17px;
+    color: rgba(177, 163, 177, 0.774);
+}
+hr{
+    margin-top: 30px;
+    width: 449px; 
+    ba
+}
+button{
+    font-size: 17px;
+    margin-left: 50px;
+    text-shadow: 0px 0px 0px;
+    margin-top: 32px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background-color: #0ae963;
+    color: rgb(255, 255, 255);
+}
+#generated-password{
+    background-color: whitesmoke;
+    margin-left: 63px;
+    margin-top: 45px;
+    padding: 23px 30px 23px 32px;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: rgb(27, 27, 80);
+    width: 140px;
+    height: 20px;
+}
+#generated-pass2{
+    background-color: whitesmoke;
+    padding: 23px 33px;
+    border-radius: 8px;
+    margin-left: 280px;
+    margin-top: -80px;
+    background-color: rgb(27, 27, 80);
+    width: 140px;
+    height: 19px;
+}
